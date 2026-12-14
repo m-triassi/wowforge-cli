@@ -4,15 +4,13 @@ Copyright © 2023 Massimo Triassi <contact@triassi.ca>
 package cmd
 
 import (
-	"encoding/json"
-	"errors"
 	"fmt"
+	"sort"
+	"strings"
+
 	"github.com/m-triassi/wowforge-cli/pkg/curseforge"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
-	"os"
-	"sort"
-	"strings"
 )
 
 // setCmd represents the set command
@@ -28,23 +26,14 @@ the path in quotations or escape all spaces, like so:
   wowforge-cli set --install "/path to/my/install location"
   wowforge-cli set --install /path\ to/my/install\ location
 `,
-	Run: func(cmd *cobra.Command, args []string) {
-
-		if _, err := os.Stat(viper.ConfigFileUsed()); errors.Is(err, os.ErrNotExist) {
-			os.Create(viper.ConfigFileUsed())
+	RunE: func(cmd *cobra.Command, args []string) error {
+		// initConfig names the default config file when none exists yet, and
+		// WriteConfig creates it.
+		if err := viper.WriteConfig(); err != nil {
+			return fmt.Errorf("could not write settings to %s: %w", viper.ConfigFileUsed(), err)
 		}
 
-		writeErr := viper.WriteConfig()
-		if writeErr != nil {
-			fmt.Println("Error writing settings:", writeErr)
-		}
-
-		settings, readErr := json.MarshalIndent(viper.AllSettings(), "", "  ")
-		if readErr != nil {
-			fmt.Println("Error reading settings:", readErr)
-		}
-
-		fmt.Println(string(settings))
+		return printSettings(cmd.OutOrStdout())
 	},
 	Args: cobra.NoArgs,
 	PreRunE: func(cmd *cobra.Command, args []string) error {
@@ -77,30 +66,14 @@ func init() {
 
 	apiUsage := "API key from your CurseForge Studio account. This is required for some endpoints to function correctly"
 	installUsage := "Path to your target installation of World of Warcraft"
-	downloadUsage := "Path for downloaded addons to be stored (default: /tmp/)"
+	downloadUsage := "Folder for downloaded addons; zips go in a wowforge-cli subfolder (default: the system temp folder)"
 
-	originalInstall, installErr := setCmd.Flags().GetString("install")
-	if installErr == nil {
-		fmt.Println("Could not get value for \"install\" configuration value.", installErr)
-	}
-
-	originalApi, apiErr := setCmd.Flags().GetString("api-key")
-	if apiErr == nil {
-		fmt.Println("Could not get value for \"api-key\" configuration value.", apiErr)
-	}
-
-	originalDownload, downloadErr := setCmd.Flags().GetString("download-dir")
-
-	if downloadErr == nil {
-		fmt.Println("Could not get value for \"download-dir\" configuration value.", downloadErr)
-	}
-
-	setCmd.Flags().StringVar(&ApiKey, "api-key", originalApi, apiUsage)
-	setCmd.Flags().StringVar(&DownloadDir, "download-dir", originalDownload, downloadUsage)
-	setCmd.Flags().StringVar(&Install, "install", originalInstall, installUsage)
+	setCmd.Flags().StringVar(&ApiKey, "api-key", "", apiUsage)
+	setCmd.Flags().StringVar(&DownloadDir, "download-dir", "", downloadUsage)
+	setCmd.Flags().StringVar(&Install, "install", "", installUsage)
 
 	flavorUsage := fmt.Sprintf("Target WoW flavor, one of: %s", flavorChoices())
-	setCmd.Flags().StringVar(&Flavor, "flavor", viper.GetString("flavor"), flavorUsage)
+	setCmd.Flags().StringVar(&Flavor, "flavor", "", flavorUsage)
 
 	if flavorErr := viper.BindPFlag("flavor", setCmd.Flags().Lookup("flavor")); flavorErr != nil {
 		fmt.Println(flavorErr)

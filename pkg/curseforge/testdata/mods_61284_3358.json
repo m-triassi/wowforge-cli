@@ -1,0 +1,318 @@
+{
+  "data": [
+    {
+      "id": 61284,
+      "gameId": 1,
+      "name": "Details! Damage Meter",
+      "slug": "details",
+      "links": {
+        "websiteUrl": "https://www.curseforge.com/wow/addons/details",
+        "wikiUrl": "",
+        "issuesUrl": "",
+        "sourceUrl": "https://github.com/Tercioo/Details-Damage-Meter"
+      },
+      "summary": "Complete combat analysis, gathering damage, healing, and other importante stuff.",
+      "status": 4,
+      "downloadCount": 378643044,
+      "favoriteCount": 5169,
+      "isFeatured": false,
+      "primaryCategoryId": 1019,
+      "categories": [
+        {
+          "id": 1014,
+          "gameId": 1,
+          "name": "Boss Encounters",
+          "slug": "boss-encounters",
+          "url": "https://www.curseforge.com/wow/addons/boss-encounters",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/450/636135209695287536.png",
+          "dateModified": "2016-10-31T19:29:29.53Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        },
+        {
+          "id": 1019,
+          "gameId": 1,
+          "name": "Combat",
+          "slug": "combat",
+          "url": "https://www.curseforge.com/wow/addons/combat",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/455/636135209724699753.png",
+          "dateModified": "2016-10-31T19:29:32.47Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        },
+        {
+          "id": 1004,
+          "gameId": 1,
+          "name": "PvP",
+          "slug": "pvp",
+          "url": "https://www.curseforge.com/wow/addons/pvp",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/440/636135209635968438.png",
+          "dateModified": "2016-10-31T19:29:23.613Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        }
+      ],
+      "classId": 1,
+      "authors": [
+        {
+          "id": 4961209,
+          "name": "Terciob",
+          "url": "https://www.curseforge.com/members/terciob",
+          "avatarUrl": null,
+          "userTierInfo": {
+            "tierLevel": 6,
+            "downloadsThreshold": 500000000
+          }
+        }
+      ],
+      "logo": {
+        "id": 109996,
+        "modId": 61284,
+        "title": "636383851490858804.png",
+        "description": "",
+        "thumbnailUrl": "https://media.forgecdn.net/avatars/thumbnails/109/996/256/256/636383851490858804.png",
+        "url": "https://media.forgecdn.net/avatars/109/996/636383851490858804.png"
+      },
+      "mainFileId": 9801507,
+      "latestFilesIndexes": [
+        {
+          "gameVersion": "4.4.2",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 77522
+        },
+        {
+          "gameVersion": "3.4.5",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 73713
+        },
+        {
+          "gameVersion": "5.5.4",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 79434
+        },
+        {
+          "gameVersion": "2.5.6",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 73246
+        },
+        {
+          "gameVersion": "1.15.9",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 67408
+        },
+        {
+          "gameVersion": "3.80.2",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 81212
+        },
+        {
+          "gameVersion": "1.60.1",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 88568
+        },
+        {
+          "gameVersion": "12.1.5",
+          "fileId": 9817297,
+          "filename": "Details-Details.20261124.15450.172-4-g3a40ae5.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 517
+        }
+      ],
+      "latestEarlyAccessFilesIndexes": [],
+      "dateCreated": "2013-07-10T17:56:21.983Z",
+      "dateModified": "2026-11-25T21:15:47.237Z",
+      "dateReleased": "2026-11-25T21:11:32.333Z",
+      "allowModDistribution": false,
+      "gamePopularityRank": 5,
+      "isAvailable": true,
+      "hasCommentsEnabled": false,
+      "licenseType": "All Rights Reserved",
+      "thumbsUpCount": 1,
+      "featuredProjectTag": 0
+    },
+    {
+      "id": 3358,
+      "gameId": 1,
+      "name": "DBM - Deadly Boss Mods (DBM-Core)",
+      "slug": "deadly-boss-mods",
+      "links": {
+        "websiteUrl": "https://www.curseforge.com/wow/addons/deadly-boss-mods",
+        "wikiUrl": "https://github.com/DeadlyBossMods/DeadlyBossMods/wiki",
+        "issuesUrl": "https://github.com/DeadlyBossMods/DeadlyBossMods/issues",
+        "sourceUrl": "https://github.com/DeadlyBossMods/DeadlyBossMods"
+      },
+      "summary": "A Swiss Army knife that gives you fight info & tools for dungeons & raids. Supporting  Midnight, Forever, Mists of Pandaria, Wrath Titan, Burning Crusade, Vanilla.",
+      "status": 4,
+      "downloadCount": 646518767,
+      "favoriteCount": 54725,
+      "isFeatured": false,
+      "primaryCategoryId": 1014,
+      "categories": [
+        {
+          "id": 1014,
+          "gameId": 1,
+          "name": "Boss Encounters",
+          "slug": "boss-encounters",
+          "url": "https://www.curseforge.com/wow/addons/boss-encounters",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/450/636135209695287536.png",
+          "dateModified": "2016-10-31T19:29:29.53Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        },
+        {
+          "id": 1004,
+          "gameId": 1,
+          "name": "PvP",
+          "slug": "pvp",
+          "url": "https://www.curseforge.com/wow/addons/pvp",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/440/636135209635968438.png",
+          "dateModified": "2016-10-31T19:29:23.613Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        },
+        {
+          "id": 1019,
+          "gameId": 1,
+          "name": "Combat",
+          "slug": "combat",
+          "url": "https://www.curseforge.com/wow/addons/combat",
+          "iconUrl": "https://media.forgecdn.net/avatars/54/455/636135209724699753.png",
+          "dateModified": "2016-10-31T19:29:32.47Z",
+          "isClass": false,
+          "classId": 1,
+          "parentCategoryId": 1
+        }
+      ],
+      "classId": 1,
+      "authors": [
+        {
+          "id": 456264,
+          "name": "MysticalOS",
+          "url": "https://www.curseforge.com/members/mysticalos",
+          "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/10e27b80-104f-4106-8d00-9e777d5fd4be-profile_image-150x150.png",
+          "userTierInfo": {
+            "tierLevel": 6,
+            "downloadsThreshold": 500000000
+          }
+        },
+        {
+          "id": 101026306,
+          "name": "QTartemis",
+          "url": "https://www.curseforge.com/members/qtartemis",
+          "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ed2322f-4e6c-4cac-9dbd-f159dc24b7e4-profile_image-150x150.png",
+          "userTierInfo": {
+            "tierLevel": 4,
+            "downloadsThreshold": 10000000
+          }
+        },
+        {
+          "id": 41673,
+          "name": "Tandanu",
+          "url": "https://www.curseforge.com/members/tandanu",
+          "avatarUrl": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-150x150.png",
+          "userTierInfo": {
+            "tierLevel": 3,
+            "downloadsThreshold": 1000000
+          }
+        }
+      ],
+      "logo": {
+        "id": 199661,
+        "modId": 3358,
+        "title": "636908483866103322.png",
+        "description": "",
+        "thumbnailUrl": "https://media.forgecdn.net/avatars/thumbnails/199/661/256/256/636908483866103322.png",
+        "url": "https://media.forgecdn.net/avatars/199/661/636908483866103322.png"
+      },
+      "mainFileId": 9840002,
+      "latestFilesIndexes": [
+        {
+          "gameVersion": "4.4.2",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 77522
+        },
+        {
+          "gameVersion": "3.4.5",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 73713
+        },
+        {
+          "gameVersion": "5.5.4",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 79434
+        },
+        {
+          "gameVersion": "2.5.6",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 73246
+        },
+        {
+          "gameVersion": "1.15.9",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 67408
+        },
+        {
+          "gameVersion": "3.80.2",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 81212
+        },
+        {
+          "gameVersion": "1.60.1",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 88568
+        },
+        {
+          "gameVersion": "12.1.5",
+          "fileId": 9921037,
+          "filename": "DBM-Core-12.1.26-5-g04253fa.zip",
+          "releaseType": 3,
+          "gameVersionTypeId": 517
+        }
+      ],
+      "latestEarlyAccessFilesIndexes": [],
+      "dateCreated": "2008-04-29T12:50:26Z",
+      "dateModified": "2026-11-29T23:06:40.177Z",
+      "dateReleased": "2026-11-29T23:04:15.55Z",
+      "allowModDistribution": false,
+      "gamePopularityRank": 6,
+      "isAvailable": true,
+      "hasCommentsEnabled": false,
+      "licenseType": "All Rights Reserved",
+      "thumbsUpCount": 4,
+      "featuredProjectTag": 0
+    }
+  ]
+}
