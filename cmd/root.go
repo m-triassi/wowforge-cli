@@ -44,7 +44,8 @@ var rootCmd = &cobra.Command{
 of your chosen addons. It maintains a list of tracked addons for you, and allows you to upgrade them
 all together. Its commands follow Homebrew: install, uninstall, upgrade, outdated, list, pin, and so on.
 
-search, info, and installing by slug need a CurseForge API key; everything else works without one.
+search, info, list --refresh, and installing by slug need a CurseForge API key; everything else
+works without one.
 `,
 	SilenceUsage:  true,
 	SilenceErrors: true,

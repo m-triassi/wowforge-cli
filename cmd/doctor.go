@@ -194,7 +194,7 @@ func (d *doctor) checkFlavor(installPath string) {
 func (d *doctor) checkAPIKey() {
 	d.p.Header("CurseForge API key")
 	if viper.GetString("api-key") == "" {
-		d.info("no API key is set; search, info, and installing by slug are unavailable")
+		d.info("no API key is set; search, info, list --refresh, and installing by slug are unavailable")
 		d.fix("get a key at https://console.curseforge.com, then run wowforge-cli set --api-key <key>")
 		return
 	}

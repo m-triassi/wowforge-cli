@@ -1,9 +1,9 @@
 # WoWForge-CLI
 
-WoWForge-CLI is a simple command line utility for Linux that can be used to track and install addons for World of Warcraft from CurseForge. It's extremely simplistic and lightweight requiring very little setup or external dependencies.
+WoWForge-CLI is a lightweight command line utility for Linux and macOS that tracks, installs, and upgrades World of Warcraft addons from CurseForge. It is a single binary that needs very little setup and no external dependencies.
 
 ## Installation
-Currently pre-built binaries are available for download in the repositories [releases](https://github.com/m-triassi/wowforge-cli/releases) page. Simply download a release and follow the guidance below.
+Currently pre-built binaries are available for download on the repository's [releases](https://github.com/m-triassi/wowforge-cli/releases) page. Simply download a release and follow the guidance below.
 
 ### Linux
 
@@ -99,6 +99,8 @@ wowforge-cli doctor
 
 `wowforge-cli` follows [Homebrew](https://brew.sh/)'s command names, so `install`, `upgrade`, `outdated`, `list`, and `pin` do what a brew user expects. The commands from earlier releases (`add`, `update`, `remove`) still work as aliases.
 
+Addons tracked by an earlier release carry over: the config file is converted to the new format the next time a command saves it, such as `install`, `upgrade`, or `pin`. Until those addons are upgraded or reinstalled, `list` and `outdated` show `unknown` as their installed version.
+
 Addons are named by their CurseForge project ID, listed under "Project ID" in the "About Project" section of each addon's page. With an API key (see below), you can also use the addon's slug, the last part of its page URL: `details` for `https://www.curseforge.com/wow/addons/details`.
 
 ### Installing addons
@@ -170,6 +172,8 @@ wowforge-cli config                            # show settings, with the API key
 wowforge-cli set --flavor classic              # retail, classic, tbc, cata, mop, or forever
 wowforge-cli set --download-dir ~/Downloads    # where zips are kept while installing
 ```
+
+Settings and tracked addons are saved in `~/.wowforge-cli.json`. Pass `--config <file>` to any command to use a different file.
 
 ### CurseForge API key
 
